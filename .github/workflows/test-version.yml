@@ -1,0 +1,15 @@
+name: Test Second Version
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Run demo action
+        uses: Danyakzv/demo-action@demo-v2
