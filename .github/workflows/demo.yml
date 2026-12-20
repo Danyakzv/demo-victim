@@ -12,4 +12,4 @@ jobs:
 
     steps:
       - name: Run demo action
-        uses: Danyakzv/demo-action@v1
+        uses: Danyakzv/demo-action@20a1fdecbe76128f3776fc6773cfb0e5c3c1d327
